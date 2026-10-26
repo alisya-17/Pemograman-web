@@ -1,0 +1,70 @@
+/*  CSS VARIBLES  */
+:root {
+    --primary-color: #008080;
+    --primary-dark: #005a5a;
+    --accent-color: #ff9800;
+    --secondary-color: #1a252c;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+    --text-muted: #666666;
+    --boeder-color: #e0e0e0;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --transition-fast: all 0.3s ease;
+}
+
+/*  CSS RESET & GLOBAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  Bikin bg */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--secondary-color);
+    background-color: var(--bg-light);
+}
+
+/* judul */
+h2 {
+    text-align: center;
+}
+
+/* Bikin garis tabel */
+table {
+    width: 80%;
+    margin: 0 auto;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 8px;
+}
+
+/*  th tabel */
+th {
+    background-color: var(--primary-color);
+    text-align: center;
+    color: var(--white);
+}
+
+/* td tabel */
+td {
+    background-color: #ffffff;
+}
+
+.text_bold {
+    font-weight: bold;
+}
+
+.text_center {
+    text-align: center;
+}
+
+.text_right {
+    text-align: right;
+}
