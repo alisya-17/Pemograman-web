@@ -13,7 +13,7 @@ function pesanPaket(namaPaket, harga) {
 
     if (konfirmasi) {
         // Redirect ke halaman kontak jika pengguna menyetujui
-        window.location.href = "konak.html";
+        window.location.href = "kontak.html";
     }
 }
 
@@ -57,7 +57,7 @@ function tambahInputLink() {
     divBaru.id = "referensi-row-" + jumlahLink;
 
     // 3. Masukkan template HTML untuk inputan baru beserta tombol hapus
-    divBaru.innerHTML = '<input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-$(jumlahLink).com" class="input-dynamic"> <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>';
+    divBaru.innerHTML = `<input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic"> <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>`;
 
     // 4. Sisipkan elemen baru ke dalam container DOM
     container.appendChild(divBaru);
