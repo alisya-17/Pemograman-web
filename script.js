@@ -19,8 +19,8 @@ function pesanPaket(namaPaket, harga) {
 
 // 2. Fungsi simulasi hitung estimasi biaya
 function hitungEstimasi() {
-    let paketSelect = document.getElementById("Pilihan-paket");
-    let addonSelect = document.getElementById("Layanan-tambahan");
+    let paketSelect = document.getElementById("pilihan-paket");
+    let addonSelect = document.getElementById("layanan-tambahan");
     let hasilText = document.getElementById("hasil-estimasi");
 
     // Validasi pemilihan paket dasar
