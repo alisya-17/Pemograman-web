@@ -2,7 +2,7 @@
 console.log("JavaScript Poliban DigiCraft Studio siap digunakan.");
 
 
-// A. LOGIKA UNTUK HALAMAN PRODUK (profuk.html)
+// A. LOGIKA UNTUK HALAMAN PRODUK (produk.html)
 
 // 1. Fungsi konfirmasi pemesanan paket layanan
 function pesanPaket(namaPaket, harga) {
@@ -33,7 +33,7 @@ function hitungEstimasi() {
     let biayaTambahan = parseInt(addonSelect.value);
     let total = hargaDasar + biayaTambahan;
 
-    // Ta,pilkan hasil ke DOM dengan format rupiah
+    // Tampilkan hasil ke DOM dengan format rupiah
     hasilText.innerText = "Rp " + total.toLocaleString("id-ID");
     hasilText.style.color = "008080"; //aksen warna teal poliban
 }
@@ -57,12 +57,16 @@ function tambahInputLink() {
     divBaru.id = "referensi-row-" + jumlahLink;
 
     // 3. Masukkan template HTML untuk inputan baru beserta tombol hapus
-    divBaru.innerHTML = `<input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic"> <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>`;
+    divBaru.innerHTML = `
+    <input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
+    <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>
+    `;
 
     // 4. Sisipkan elemen baru ke dalam container DOM
     container.appendChild(divBaru);
 
     console.log("Input link referensi ke-" + jumlahLink + "berhasil ditambahkan.");
+    console.log(container);
 }
 
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -75,6 +75,23 @@
                         </div>
 
                         <div class="form-group">
+                            <label>Link Website Acuan / Referensi Desain Anda :</label>
+                            <p style="font-size: 0.85rem; color: #666; margin-bottom: 8px;">
+                                Punya contoh website yang Anda sukai? Klik tombol tambah jika memiliki lebih dari 1 tautan acuan.
+                            </p>
+
+                            <!-- WADAH PENAMPUNG ELEMEN INPUTAN YANG DITAMBAHKAN JS -->
+                            <div id="wadah-referensi">
+                                <div class="dynamic-input-row" id="referensi-row-1">
+                                    <input type="url" name="referensi_link[]" placeholder="[Link bermasalah akan dihapus]" class="input-dynamic">
+                                </div>
+                            </div>
+
+                            <!-- TOMBOL PEMICU JAVASCRIPT tambahInputLink() -->
+                            <button type="button" class="btn-tambah" onclick="tambahInputLink()">+ Tambah Link Acuan Lain</button>
+                        </div>
+
+                        <div class="form-group">
                             <label>Layanan Tambahan (ADD-Ons):</label>
                             <div class="checkbox-group">
                                 <label class="checkbox-item">
@@ -116,10 +133,9 @@
 
                 <div class="info-item">
                     <strong>🏢 Alamat Studio :</strong>
-                    <p><b>Poliban DigiCraft Studio Banjarmasin</b><br>
+                    <p>Poliban DigiCraft Studio Banjarmasin<br>
                         Gedung Laboratorium Bisnis Diigtal, Kampus Politeknik Negeri Banjarmasin <br>
                         Jl. Brigjen H. Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Seletan <br>
-                        Email: <i>info@digicraftstudio.poliban.ac.id</i> | Whatsapp: <i>0812-5555-888</i>
                     </p>
                 </div>
 
@@ -150,5 +166,6 @@
             <p>&copy; 2026 Poliban DigiCraft Studio - Hak Cipta Dilindungi Undang-undang.</p>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
